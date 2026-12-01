@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    
+    <!--  parameterized conster
+    
+    <constructor-arg index="0" value=""></constructor-arg>
+    <constructor-arg index="0" value=""></constructor-arg>
+    <constructor-arg index="0" value=""></constructor-arg>
+    <constructor-arg index="0" value=""></constructor-arg>
+    - -->
+   
+    
+    <bean class="com.cooder.Ex4BynameBytype.Student" id="std" autowire="byType">
+    
+   <property name="sid" value="101"></property>
+   <property name="name" value="abc"></property>
+   <property name="age" value="20"></property>
+  <!--  
+  <property name="loc" ref="add"></property>
+  --> 
+   
+    
+    </bean>
+    
+    <bean class="com.cooder.Ex4BynameBytype.Location2" id="l">
+    
+   <property name="city" value="kphb"></property>
+   <property name="pincode" value="5547597"></property>
+   
+    
+    </bean>
+    
+    
+
+
+
+</beans>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    
+    
+    <!-- Address Bean -->
+    <bean id="addr" class="com/pack/first1/Address.java">
+        <property name="city" value="Hyderabad"/>
+        <property name="state" value="Telangana"/>
+    </bean>
+
+    <!-- Employee Bean -->
+    <bean id="emp" class="com/pack/first1/Address.java">
+        <property name="empId" value="101"/>
+        <property name="empName" value="Irfan"/>
+        <property name="empSal" value="50000"/>
+        <property name="address" ref="addr"/>
+    </bean>
+    
+    
+    
+    
+
+</beans>

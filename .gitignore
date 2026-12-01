@@ -1,0 +1,16 @@
+.metadata/
+target/
+bin/
+build/
+node_modules/
+dist/
+coverage/
+*.class
+*.log
+.env
+.idea/
+*.iml
+__MACOSX/
+.DS_Store
+Thumbs.db
+Client/React/my-react-app.rar

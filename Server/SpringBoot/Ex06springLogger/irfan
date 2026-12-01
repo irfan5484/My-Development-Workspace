@@ -1,0 +1,202 @@
+2026-06-29T11:08:32.044+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] c.c.springaop.Ex6springAopApplication    : Starting Ex6springAopApplication using Java 21.0.7 with PID 12428 (D:\Programming\Server\SpringBoot\Ex6springLogger\target\classes started by moham in D:\Programming\Server\SpringBoot\Ex6springLogger)
+2026-06-29T11:08:32.045+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] c.c.springaop.Ex6springAopApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-06-29T11:08:32.257+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-29T11:08:32.268+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 9 ms. Found 1 JPA repository interface.
+2026-06-29T11:08:32.454+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-29T11:08:32.457+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-29T11:08:32.459+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-06-29T11:08:32.493+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 444 ms
+2026-06-29T11:08:32.593+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-29T11:08:32.638+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-29T11:08:32.641+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2026-06-29T11:08:32.744+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6a10dc82
+2026-06-29T11:08:32.745+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2026-06-29T11:08:32.750+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/606369_aop]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: 606369_aop/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-29T11:08:32.798+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-29T11:08:32.851+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-29T11:08:33.070+05:30  WARN 12428 --- [Ex6springAOP] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-29T11:08:33.370+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-29T11:08:33.375+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] c.c.springaop.Ex6springAopApplication    : Started Ex6springAopApplication in 1.571 seconds (process running for 603.375)
+2026-06-29T11:08:33.377+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-29T11:10:26.063+05:30  INFO 12428 --- [Ex6springAOP] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-06-29T11:10:26.067+05:30  INFO 12428 --- [Ex6springAOP] [Thread-17] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-29T11:10:26.070+05:30  INFO 12428 --- [Ex6springAOP] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-29T11:10:26.075+05:30  INFO 12428 --- [Ex6springAOP] [Thread-17] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-29T11:10:26.076+05:30  INFO 12428 --- [Ex6springAOP] [Thread-17] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2026-06-29T11:10:26.080+05:30  INFO 12428 --- [Ex6springAOP] [Thread-17] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
+2026-06-29T11:10:26.180+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] c.c.springaop.Ex6springAopApplication    : Starting Ex6springAopApplication using Java 21.0.7 with PID 12428 (D:\Programming\Server\SpringBoot\Ex6springLogger\target\classes started by moham in D:\Programming\Server\SpringBoot\Ex6springLogger)
+2026-06-29T11:10:26.181+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] c.c.springaop.Ex6springAopApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-06-29T11:10:26.461+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-29T11:10:26.476+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 1 JPA repository interface.
+2026-06-29T11:10:26.621+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-29T11:10:26.625+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-29T11:10:26.625+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-06-29T11:10:26.649+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 465 ms
+2026-06-29T11:10:26.750+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-29T11:10:26.846+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-29T11:10:26.849+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Starting...
+2026-06-29T11:10:26.891+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-6 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4255e641
+2026-06-29T11:10:26.892+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Start completed.
+2026-06-29T11:10:26.898+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/606369_aop]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: 606369_aop/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-29T11:10:26.978+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-29T11:10:27.058+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-29T11:10:27.701+05:30  WARN 12428 --- [Ex6springAOP] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-29T11:10:28.603+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-29T11:10:28.623+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] c.c.springaop.Ex6springAopApplication    : Started Ex6springAopApplication in 2.474 seconds (process running for 718.622)
+2026-06-29T11:10:28.631+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-29T11:10:50.410+05:30  INFO 12428 --- [Ex6springAOP] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-29T11:10:50.412+05:30  INFO 12428 --- [Ex6springAOP] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-29T11:10:50.422+05:30  INFO 12428 --- [Ex6springAOP] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 10 ms
+2026-06-29T11:12:45.385+05:30  INFO 12428 --- [Ex6springAOP] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-06-29T11:12:45.388+05:30  INFO 12428 --- [Ex6springAOP] [Thread-21] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-29T11:12:45.394+05:30  INFO 12428 --- [Ex6springAOP] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-29T11:12:45.396+05:30  INFO 12428 --- [Ex6springAOP] [Thread-21] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-29T11:12:45.397+05:30  INFO 12428 --- [Ex6springAOP] [Thread-21] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown initiated...
+2026-06-29T11:12:45.402+05:30  INFO 12428 --- [Ex6springAOP] [Thread-21] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown completed.
+2026-06-29T11:12:45.476+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] c.c.springaop.Ex6springAopApplication    : Starting Ex6springAopApplication using Java 21.0.7 with PID 12428 (D:\Programming\Server\SpringBoot\Ex6springLogger\target\classes started by moham in D:\Programming\Server\SpringBoot\Ex6springLogger)
+2026-06-29T11:12:45.476+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] c.c.springaop.Ex6springAopApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-06-29T11:12:45.809+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-29T11:12:45.824+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 1 JPA repository interface.
+2026-06-29T11:12:46.038+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-29T11:12:46.040+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-29T11:12:46.041+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-06-29T11:12:46.067+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 589 ms
+2026-06-29T11:12:46.166+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-29T11:12:46.194+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-29T11:12:46.195+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Starting...
+2026-06-29T11:12:46.225+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-7 - Added connection com.mysql.cj.jdbc.ConnectionImpl@84b8f7d
+2026-06-29T11:12:46.225+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Start completed.
+2026-06-29T11:12:46.227+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/606369_aop]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: 606369_aop/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-29T11:12:46.263+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-29T11:12:46.284+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-29T11:12:46.509+05:30  WARN 12428 --- [Ex6springAOP] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-29T11:12:46.895+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-29T11:12:46.902+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] c.c.springaop.Ex6springAopApplication    : Started Ex6springAopApplication in 1.444 seconds (process running for 856.902)
+2026-06-29T11:12:46.904+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-29T11:12:50.156+05:30  INFO 12428 --- [Ex6springAOP] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-29T11:12:50.156+05:30  INFO 12428 --- [Ex6springAOP] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-29T11:12:50.161+05:30  INFO 12428 --- [Ex6springAOP] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-06-29T11:12:50.171+05:30  WARN 12428 --- [Ex6springAOP] [http-nio-8080-exec-2] com.coders.springaop.aop.StudentAop      : Student insertion started... ❤️❤️❤️
+2026-06-29T11:32:36.693+05:30  WARN 12428 --- [Ex6springAOP] [HikariPool-7:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-7 - Thread starvation or clock leap detected (housekeeper delta=5m20s117ms884µs100ns).
+2026-06-29T11:38:14.162+05:30  WARN 12428 --- [Ex6springAOP] [HikariPool-7:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-7 - Thread starvation or clock leap detected (housekeeper delta=1m7s351ms898µs200ns).
+2026-06-29T11:50:41.099+05:30  WARN 12428 --- [Ex6springAOP] [HikariPool-7:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-7 - Thread starvation or clock leap detected (housekeeper delta=12m26s936ms180µs500ns).
+2026-06-29T11:57:55.708+05:30  WARN 12428 --- [Ex6springAOP] [HikariPool-7:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-7 - Thread starvation or clock leap detected (housekeeper delta=4m44s576ms692µs500ns).
+2026-06-29T12:07:30.303+05:30  INFO 12428 --- [Ex6springAOP] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-06-29T12:07:30.463+05:30  INFO 12428 --- [Ex6springAOP] [Thread-25] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-29T12:07:30.526+05:30  INFO 12428 --- [Ex6springAOP] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-29T12:07:30.627+05:30  INFO 12428 --- [Ex6springAOP] [Thread-25] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-29T12:07:30.739+05:30  INFO 12428 --- [Ex6springAOP] [Thread-25] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Shutdown initiated...
+2026-06-29T12:07:30.819+05:30  INFO 12428 --- [Ex6springAOP] [Thread-25] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Shutdown completed.
+2026-06-29T12:07:32.439+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] c.c.springaop.Ex6springAopApplication    : Starting Ex6springAopApplication using Java 21.0.7 with PID 12428 (D:\Programming\Server\SpringBoot\Ex6springLogger\target\classes started by moham in D:\Programming\Server\SpringBoot\Ex6springLogger)
+2026-06-29T12:07:32.442+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] c.c.springaop.Ex6springAopApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-06-29T12:07:33.810+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-29T12:07:33.879+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 55 ms. Found 1 JPA repository interface.
+2026-06-29T12:07:35.056+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-29T12:07:35.068+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-29T12:07:35.070+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-06-29T12:07:35.276+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2816 ms
+2026-06-29T12:07:35.961+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-29T12:07:36.308+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-29T12:07:36.315+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Starting...
+2026-06-29T12:07:36.407+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-8 - Added connection com.mysql.cj.jdbc.ConnectionImpl@c6858c1
+2026-06-29T12:07:36.410+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Start completed.
+2026-06-29T12:07:36.425+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/606369_aop]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: 606369_aop/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-29T12:07:36.746+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-29T12:07:37.028+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-29T12:07:37.725+05:30  WARN 12428 --- [Ex6springAOP] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-29T12:07:39.014+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-29T12:07:39.034+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] c.c.springaop.Ex6springAopApplication    : Started Ex6springAopApplication in 6.85 seconds (process running for 4149.034)
+2026-06-29T12:07:39.040+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-29T12:07:50.363+05:30  INFO 12428 --- [Ex6springAOP] [http-nio-8080-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-29T12:07:50.364+05:30  INFO 12428 --- [Ex6springAOP] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-29T12:07:50.369+05:30  INFO 12428 --- [Ex6springAOP] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-06-29T12:09:10.236+05:30  INFO 12428 --- [Ex6springAOP] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-06-29T12:09:10.239+05:30  INFO 12428 --- [Ex6springAOP] [Thread-29] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-29T12:09:10.254+05:30  INFO 12428 --- [Ex6springAOP] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-29T12:09:10.259+05:30  INFO 12428 --- [Ex6springAOP] [Thread-29] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-29T12:09:10.262+05:30  INFO 12428 --- [Ex6springAOP] [Thread-29] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Shutdown initiated...
+2026-06-29T12:09:10.276+05:30  INFO 12428 --- [Ex6springAOP] [Thread-29] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Shutdown completed.
+2026-06-29T12:09:10.539+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] c.c.springaop.Ex6springAopApplication    : Starting Ex6springAopApplication using Java 21.0.7 with PID 12428 (D:\Programming\Server\SpringBoot\Ex6springLogger\target\classes started by moham in D:\Programming\Server\SpringBoot\Ex6springLogger)
+2026-06-29T12:09:10.540+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] c.c.springaop.Ex6springAopApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-06-29T12:09:11.483+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-29T12:09:11.529+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 38 ms. Found 1 JPA repository interface.
+2026-06-29T12:09:12.096+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-29T12:09:12.098+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-29T12:09:12.100+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-06-29T12:09:12.239+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1687 ms
+2026-06-29T12:09:12.497+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-29T12:09:12.601+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-29T12:09:12.605+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Starting...
+2026-06-29T12:09:12.658+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-9 - Added connection com.mysql.cj.jdbc.ConnectionImpl@b05f1a8
+2026-06-29T12:09:12.659+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Start completed.
+2026-06-29T12:09:12.667+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/606369_aop]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: 606369_aop/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-29T12:09:12.804+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-29T12:09:12.864+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-29T12:09:13.619+05:30  WARN 12428 --- [Ex6springAOP] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-29T12:09:14.508+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-29T12:09:14.516+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] c.c.springaop.Ex6springAopApplication    : Started Ex6springAopApplication in 4.071 seconds (process running for 4244.516)
+2026-06-29T12:09:14.520+05:30  INFO 12428 --- [Ex6springAOP] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-29T12:09:37.175+05:30  INFO 12428 --- [Ex6springAOP] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-29T12:09:37.175+05:30  INFO 12428 --- [Ex6springAOP] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-29T12:09:37.182+05:30  INFO 12428 --- [Ex6springAOP] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 6 ms
+2026-06-29T12:15:54.115+05:30  INFO 12428 --- [Ex6springAOP] [RMI TCP Connection(58)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-06-29T12:15:54.139+05:30  INFO 12428 --- [Ex6springAOP] [RMI TCP Connection(58)-127.0.0.1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-29T12:15:54.155+05:30  INFO 12428 --- [Ex6springAOP] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-29T12:15:54.173+05:30  INFO 12428 --- [Ex6springAOP] [RMI TCP Connection(58)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-29T12:15:54.207+05:30  INFO 12428 --- [Ex6springAOP] [RMI TCP Connection(58)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Shutdown initiated...
+2026-06-29T12:15:54.230+05:30  INFO 12428 --- [Ex6springAOP] [RMI TCP Connection(58)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Shutdown completed.
